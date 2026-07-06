@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/fan/:path*",
+      "destination": "https://ouvrenfc.vercel.app/:path*"
+    },
+    {
+      "source": "/origin-of-life/:path*",
+      "destination": "https://origin-of-life.vercel.app/:path*"
+    }
+  ]
+}
